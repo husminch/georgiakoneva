@@ -15,9 +15,6 @@ body {
   background: #111 url('IMG_9816.jpeg') center center / cover no-repeat fixed;
   min-height: 100vh;
   min-height: 100dvh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   position: relative;
 }
 
@@ -34,12 +31,14 @@ body {
   z-index: 1;
   width: 100%;
   max-width: 420px;
-  padding: 0.5rem 1.25rem 6rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.6rem;
+  min-height: 100vh;
+  justify-content: flex-start;
 }
 
 .logo {
@@ -52,8 +51,8 @@ body {
   justify-content: center;
   background: rgba(0,0,0,0.3);
   backdrop-filter: blur(4px);
-  margin-top: -1.5rem;
-  margin-bottom: 0;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .logo span {
@@ -69,8 +68,7 @@ body {
   font-weight: 600;
   line-height: 1.1;
   text-shadow: 0 2px 10px rgba(0,0,0,0.6);
-  margin-top: 0;
-  margin-bottom: 0;
+  margin: 0.3rem 0;
 }
 
 .subtitle {
@@ -78,8 +76,7 @@ body {
   letter-spacing: 3.5px;
   text-transform: uppercase;
   opacity: 0.95;
-  margin-top: -0.2rem;
-  margin-bottom: 0.2rem;
+  margin-bottom: 1rem;
 }
 
 .social-grid {
@@ -87,7 +84,8 @@ body {
   grid-template-columns: 1fr 1fr;
   gap: 12px;
   width: 100%;
-  margin-top: 3.5rem;
+  margin-top: auto;
+  margin-bottom: 1rem;
 }
 
 .social-btn {
@@ -120,7 +118,8 @@ body {
 }
 
 .email {
-  margin-top: 2.5rem;
+  margin-top: 0.5rem;
+  margin-bottom: 2rem;
   color: white !important;
   text-decoration: none !important;
   font-size: 0.95rem;
