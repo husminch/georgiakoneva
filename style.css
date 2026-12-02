@@ -1,290 +1,119 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+/* ============================================
+   Georgia Koneva - Official Website
+   Mobile-first & fully responsive
+   ============================================ */
+
+:root {
+  --gold: #d4af37;
+  --gold-light: #e8d5a3;
+  --text: #ffffff;
+  --glass: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(255, 255, 255, 0.25);
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
-html,
-body{
-    width:100%;
-    min-height:100%;
-    overflow-x:hidden;
-    font-family:"Inter",sans-serif;
-    background:#000;
-    color:#fff;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-    position:relative;
+html, body {
+  height: 100%;
+  overflow-x: hidden;
 }
 
-.background{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-
-    background-image:url("IMG_4944.jpeg");
-    background-size:cover;
-    background-position:center 35%;
-    background-repeat:no-repeat;
-
-    z-index:0;
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: #1a1a1a url('IMG_9816.jpeg') center / cover no-repeat fixed;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
 }
 
-.overlay{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-
-    background:
-        linear-gradient(
-            to bottom,
-            rgba(0,0,0,.38),
-            rgba(0,0,0,.15),
-            rgba(0,0,0,.72)
-        );
-
-    z-index:1;
+.bg-overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0.25) 40%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+  z-index: 0;
+  pointer-events: none;
 }
 
-.hero{
-    position:relative;
-    z-index:2;
-    min-height:100vh;
-    display:flex;
-    justify-content:flex-start;
-    align-items:center;
-    padding:70px 20px 40px;
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem 1.25rem 3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
 }
 
-.container{
-    width:100%;
-    max-width:420px;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    margin-top:-80px;
-}
-.logo{
-    width:90px;
-    height:90px;
-    border-radius:50%;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    margin-bottom:18px;
-    border:1px solid rgba(212,175,55,.45);
-    background:rgba(255,255,255,.08);
-    backdrop-filter:blur(20px);
-    -webkit-backdrop-filter:blur(20px);
-    box-shadow:
-        0 10px 40px rgba(0,0,0,.35),
-        0 0 25px rgba(212,175,55,.15);
+.logo {
+  width: 92px;
+  height: 92px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+  margin-bottom: 0.5rem;
 }
 
-.logo span{
-    font-family:"Cormorant Garamond",serif;
-    font-size:42px;
-    font-weight:700;
-    color:#d4af37;
-    letter-spacing:2px;
+.logo span {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 1px;
 }
 
-h1{
-    font-family:"Cormorant Garamond",serif;
-    font-size:54px;
-    font-weight:700;
-    text-align:center;
-    margin-bottom:4px;
-    text-shadow:0 8px 30px rgba(0,0,0,.45);
+.name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 8vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
 }
 
-.subtitle{
-    font-size:12px;
-    letter-spacing:5px;
-    color:rgba(255,255,255,.72);
-    margin-bottom:170px;
-}
-.buttons{
-    
-    width:100%;
-    display:flex;
-    flex-direction:column;
-    gap:10px;
-    margin-top:0;
-    
-}.button{
-    width:100%;
-    height:56px;
-    display:flex;
-    align-items:center;
-    gap:16px;
-    padding:0 20px;
-    text-decoration:none;
-    color:#fff;
-    border-radius:22px;
-    background:rgba(255,255,255,.10);
-    border:1px solid rgba(255,255,255,.16);
-    backdrop-filter:blur(22px);
-    -webkit-backdrop-filter:blur(22px);
-    box-shadow:
-        0 12px 35px rgba(0,0,0,.30),
-        inset 0 1px 0 rgba(255,255,255,.15);
-    transition:.35s ease;
+.subtitle {
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  opacity: 0.9;
+  margin-top: -0.5rem;
+  font-weight: 500;
 }
 
-.button:hover{
-    transform:translateY(-3px);
-    background:rgba(255,255,255,.15);
-    border-color:rgba(212,175,55,.40);
+.social-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: 100%;
+  margin-top: 1rem;
 }
 
-.icon{
-    width:42px;
-    height:42px;
-    border-radius:50%;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    background:rgba(255,255,255,.08);
-}
-
-.icon i{
-    font-size:20px;
-}
-
-.onlyfans-icon img{
-    width:24px;
-    height:24px;
-    border-radius:50%;
-    object-fit:cover;
-}
-
-.button span{
-    flex:1;
-    text-align:center;
-    margin-right:42px;
-    font-size:17px;
-    font-weight:500;
-}
-
-.instagram i{color:#E1306C;}
-.snapchat i{color:#FFD400;}
-.shop i{color:#d4af37;}
-.telegram i{color:#2AABEE;}
-
-.contact{
-    margin-top:34px;
-    text-align:center;
-}
-
-.contact a{
-    color:rgba(255,255,255,.72);
-    text-decoration:none;
-    font-size:14px;
-    letter-spacing:.5px;
-    transition:.3s ease;
-}
-
-.contact a:hover{
-    color:#ffffff;
-}
-
-.container{
-    animation:fadeUp .9s ease;
-}
-
-@keyframes fadeUp{
-
-    from{
-        opacity:0;
-        transform:translateY(30px);
-    }
-
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
-
-}
-
-.background{
-    animation:zoomBackground 18s ease-in-out infinite alternate;
-}
-
-@keyframes zoomBackground{
-
-    from{
-        transform:scale(1.03);
-    }
-
-    to{
-        transform:scale(1.08);
-    }
-
-}
-@media(max-width:480px){
-
-    .hero{
-        padding:80px 18px 40px;
-    }
-    .logo{
-        width:80px;
-        height:80px;
-        margin-bottom:22px;
-    }
-
-    .logo span{
-        font-size:38px;
-    }
-
-    h1{
-        font-size:44px;
-        line-height:1;
-    }
-
-    .subtitle{
-
-    font-size:11px;
-    letter-spacing:4px;
-    margin-bottom:150px;
-    }
-    
-    .button{
-        height:62px;
-        padding:0 18px;
-        border-radius:20px;
-    }
-
-    .icon{
-        width:38px;
-        height:38px;
-    }
-
-    .icon i{
-        font-size:18px;
-    }
-
-    .onlyfans-icon img{
-        width:22px;
-        height:22px;
-    }
-
-    .button span{
-        font-size:16px;
-        margin-right:38px;
-    }
-
-    .contact{
-        margin-top:28px;
-    }
-
-    .contact a{
-        font-size:13px;
-    }
-
-}
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding:
